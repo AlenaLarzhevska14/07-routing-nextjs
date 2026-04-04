@@ -11,7 +11,7 @@ export default async function NotePage() {
   const queryClient = new QueryClient();
 
   await queryClient.prefetchQuery({
-    queryKey: ["notes", "", 1],
+    queryKey: ["notes", "", 1, "all"],
     queryFn: () => fetchNotes("", 1),
   });
 
