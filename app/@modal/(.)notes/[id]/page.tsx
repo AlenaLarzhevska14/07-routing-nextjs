@@ -24,7 +24,7 @@ export default async function NoteModalPage({ params }: NoteModalPageProps) {
 
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
-      <NotePreview />
+      <NotePreview noteId={id} />
     </HydrationBoundary>
   );
 }
